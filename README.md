@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on [Field Service Management](https://github.com/kunigirikavya-kk/Zidio/tree/main)
 
-- 🌱 I’m currently learning **🚀 Skilled in Java, Spring Boot, Full-Stack Development, Python, SQL, and Git.
+- 🌱**🚀 Skilled in Java, Spring Boot, Full-Stack Development, Python, SQL, and Git.
 -🤖 Interested in Artificial Intelligence, Machine Learning, Cloud Computing, and Backend Development**
 
 - 👨‍💻 All of my projects are available at [https://kavya3.netlify.app/](https://kavya3.netlify.app/)
