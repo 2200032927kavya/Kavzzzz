@@ -14,8 +14,8 @@
 
 - 📫 How to reach me **kunigirikavya@gmail.com**
 
-- ⚡**Passionate about building scalable applications and solving real-world problems through clean and efficient code.
-- Strong analytical thinker, quick learner, and solution-oriented developer.**
+- ⚡**Enthusiastic software developer passionate about creating innovative solutions that make a meaningful impact.
+ Problem solver by mindset, lifelong learner by choice, and developer by passion**
   
 <h3 align="left">Connect with me:</h3>
 <p align="left">
