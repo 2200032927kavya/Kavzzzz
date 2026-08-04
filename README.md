@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kunigiri Kavya</h1>
-<h3 align="center">A Passionate Software Developer from India</h3>
+<h3 align="center">Software Developer| Java Developer|AI & ML Enthusiast</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kunigirikavya-kk&label=Profile%20views&color=0e75b6&style=flat" alt="kunigirikavya-kk" /> </p>
 
@@ -7,13 +7,15 @@
 
 - 🔭 I’m currently working on [Field Service Management](https://github.com/kunigirikavya-kk/Zidio/tree/main)
 
-- 🌱 I’m currently learning **Frameworks**
+- 🌱 **Skilled in Java, Spring Boot, Full-Stack Development, Python, SQL, and Git**
+- **🤖 Interested in Artificial Intelligence, Machine Learning, Cloud Computing, and Backend Development**
 
 - 👨‍💻 All of my projects are available at [https://kavya3.netlify.app/](https://kavya3.netlify.app/)
 
 - 📫 How to reach me **kunigirikavya@gmail.com**
 
-- ⚡ Fun fact **I think am a Analytical Thinker, Problem solver,solution-oriented individual**
+- ⚡**Passionate about building scalable applications and solving real-world problems through clean and efficient code**
+- **Strong analytical thinker, quick learner, and solution-oriented developer**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
